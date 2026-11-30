@@ -4,16 +4,16 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import styles from "./IdentityMenu.module.css";
 
-// As páginas ainda não existem: trocar "#" pelas rotas quando forem criadas.
+// TODO: About ainda não existe; trocar "#" pela rota quando for criada.
 const links = [
   {
     label: "Projects",
-    href: "#",
+    href: "/projects",
     icon: <path d="M11 7 3.5 16 11 25M21 7l7.5 9-7.5 9M18.5 5 13.5 27" />,
   },
   {
     label: "Knowledge Base",
-    href: "#",
+    href: "/knowledge",
     icon: (
       <>
         <path d="M3 6.5c5.2-2.1 9.6-1.2 13 2.1v19c-3.4-3.3-7.8-4.2-13-2.1v-19ZM29 6.5c-5.2-2.1-9.6-1.2-13 2.1v19c3.4-3.3 7.8-4.2 13-2.1v-19Z" />

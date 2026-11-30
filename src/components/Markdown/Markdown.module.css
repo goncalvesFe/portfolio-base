@@ -1,0 +1,183 @@
+.markdown {
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+
+.markdown > :first-child {
+  margin-top: 0;
+}
+
+.markdown p,
+.markdown ul,
+.markdown ol,
+.markdown blockquote {
+  margin: 0 0 1.1em;
+}
+
+.markdown h2,
+.markdown h3,
+.markdown h4,
+.markdown h5,
+.markdown h6 {
+  margin: 2.2em 0 0.7em;
+  font-family: var(--font-display);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.markdown h2 {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+  color: var(--cyan);
+  font-size: 28px;
+}
+
+.markdown h3 {
+  font-size: 22px;
+}
+
+.markdown h4 {
+  font-size: 18px;
+}
+
+.markdown h5,
+.markdown h6 {
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.markdown ul,
+.markdown ol {
+  padding-left: 1.4em;
+}
+
+.markdown li {
+  margin: 0.3em 0;
+}
+
+.markdown li::marker {
+  color: var(--cyan);
+}
+
+.markdown strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+.markdown a {
+  color: var(--cyan);
+  text-decoration: underline;
+  text-decoration-color: rgba(22, 200, 242, 0.4);
+  text-underline-offset: 3px;
+  transition:
+    color 180ms ease,
+    text-decoration-color 180ms ease;
+}
+
+.markdown a:hover,
+.markdown a:focus-visible {
+  color: var(--cyan-bright);
+  text-decoration-color: currentColor;
+}
+
+/* Links para outras notas do site (vindos dos [[wikilinks]] do Obsidian). */
+.markdown .internalLink {
+  display: inline-block;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--surface);
+  text-decoration: none;
+}
+
+.markdown .internalLink::after {
+  content: " ↗";
+}
+
+.markdown .internalLink:hover,
+.markdown .internalLink:focus-visible {
+  outline: none;
+  border-color: var(--cyan-bright);
+  background: var(--surface-hover);
+}
+
+.markdown code {
+  padding: 0.1em 0.4em;
+  border: 1px solid rgba(22, 200, 242, 0.2);
+  border-radius: 3px;
+  background: rgba(3, 20, 31, 0.8);
+  color: var(--cyan-bright);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.88em;
+}
+
+.markdown blockquote {
+  padding: 4px 0 4px 18px;
+  border-left: 2px solid var(--cyan);
+  color: var(--muted);
+}
+
+.markdown img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.6em auto;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: #fff;
+}
+
+.tableWrap {
+  max-width: 100%;
+  margin: 0 0 1.4em;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--surface);
+}
+
+.markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+}
+
+.markdown th,
+.markdown td {
+  padding: 8px 14px;
+  border-bottom: 1px solid rgba(22, 200, 242, 0.16);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.markdown th {
+  color: var(--cyan);
+  background: rgba(8, 43, 60, 0.6);
+  font-weight: 600;
+}
+
+.markdown tr:last-child td {
+  border-bottom: 0;
+}
+
+.markdown tbody tr:hover {
+  background: rgba(22, 200, 242, 0.05);
+}
+
+@media (max-width: 760px) {
+  .markdown {
+    font-size: 15px;
+  }
+
+  .markdown h2 {
+    font-size: 23px;
+  }
+
+  .markdown h3 {
+    font-size: 19px;
+  }
+}

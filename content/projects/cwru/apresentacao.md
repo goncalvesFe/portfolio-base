@@ -1,18 +1,11 @@
 ---
-title: CWRU
-subtitle: Diagnóstico de falhas em rolamentos com machine learning
-description: Estudo de machine learning aplicado ao diagnóstico de falhas em rolamentos de motores elétricos a partir de sinais de vibração, usando o dataset público da Case Western Reserve University.
-repository: https://github.com/goncalvesFe/machine-learning-cwru
-createdat: 2026-11-22
-updatedat: 2026-11-22
-tags:
-  - projetos
-  - machine_learning
+title: Apresentação
+description: O banco de dados de rolamentos da CWRU, a bancada de testes e os arquivos de dados.
+order: 1
 ---
 Site da descrição do projeto:
 https://engineering.case.edu/bearingdatacenter
 
-# Apresentação
 A seguinte nota se trata da tradução do site acima:
 
 Frequentemente, são necessários experimentos para validar novas tecnologias, teorias e técnicas. Estes experimentos com rolamentos de motores foram iniciados com o objetivo de caracterizar o desempenho do IQ PreAlert, um sistema de avaliação da condição de rolamentos de motores desenvolvido pela Rockwell. Desde essa iniciativa inicial, o programa experimental expandiu-se, passando a oferecer um banco de dados sobre o desempenho de motores que pode ser utilizado para validar e/ou aprimorar diversas técnicas de avaliação da condição de motores. Alguns projetos que utilizaram ou estão utilizando atualmente esse banco de dados incluem: a tecnologia de avaliação da condição Winsnode, técnicas de diagnóstico baseadas em modelos e algoritmos para a determinação da velocidade de motores.

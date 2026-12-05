@@ -57,6 +57,8 @@ $$
 
 onde $D$ é o diâmetro primitivo, $d$ o diâmetro da esfera, $\alpha$ o ângulo de contato, $n$ o número de elementos rolantes e $f_s$ a velocidade de rotação (Hz).
 
+> **Observação sobre a BSF:** na forma clássica (Randall e Antoni, 2011), a frequência de rotação da esfera é $BSF = \frac{D \cdot f_s}{2d} \left\{ 1 - \left( \frac{d}{D} \cos(\alpha) \right)^2 \right\}$. A fórmula acima não tem o fator 2 no denominador, ou seja, vale o dobro: é a frequência em que um **defeito na esfera** se manifesta, porque a cada rotação ela bate nas duas pistas (interna e externa). Por isso a falha de esfera aparece em $2 \times BSF$.
+
 Cada impacto excita as **frequências de ressonância** do rolamento, que são muito mais altas. O resultado é uma oscilação (_ringing_) que decai exponencialmente e se repete na frequência de falha (Figura 1).
 
 ![[rolamento-sinal-falha.jpg]]
@@ -78,6 +80,22 @@ Ou seja, o espectro AM tem **três componentes**: um pico em $f_r$ (amplitude $A
 > **Ideia central:** no espectro, a falha de um rolamento aparece como bandas laterais em torno da frequência de ressonância, espaçadas pela frequência de falha. Para diagnosticar, é preciso recuperar o sinal modulador (a falha) a partir do sinal AM. Isso é feito pela **análise de envelope**, uma técnica de demodulação.
 
 ![[modulacao-aplitude.png]]
+
+#### Por que não basta procurar as bandas laterais no espectro
+
+O modelo AM acima supõe impactos **perfeitamente periódicos**, mas na prática isso não acontece. Os elementos rolantes deslizam um pouco, e o intervalo entre impactos varia aleatoriamente cerca de **1–2%**. Esse pequeno desvio "borra" os harmônicos e as bandas laterais, principalmente em altas frequências (justamente na região da ressonância). Por isso, procurar as bandas laterais direto no espectro bruto costuma falhar. A análise de envelope resolve isso: depois da demodulação, as frequências de falha ficam nítidas em baixas frequências, onde o borramento é pequeno.
+
+#### Modulações adicionais conforme o local da falha
+
+Além da frequência de falha, a posição do defeito em relação à **zona de carga** do rolamento cria modulações extras, que ajudam a identificar o tipo de falha no espectro de envelope:
+
+| Local da falha | Comportamento | O que aparece no espectro de envelope |
+|---|---|---|
+| **Pista externa** | Fica parada; o defeito está sempre na mesma posição em relação à carga | BPFO e seus harmônicos, normalmente sem bandas laterais |
+| **Pista interna** | Gira com o eixo; o defeito entra e sai da zona de carga a cada volta | BPFI e harmônicos com bandas laterais em $\pm f_s$ (frequência do eixo) |
+| **Esfera** | Gira junto com a gaiola; o defeito entra e sai da zona de carga na rotação da gaiola | $2 \times BSF$ e harmônicos com bandas laterais em $\pm FTF$ |
+
+Essa tabela é útil para interpretar os dados da CWRU, que têm exatamente esses três tipos de falha (Inner Race, Ball e Outer Race).
 
 ### 2.2 Simulação do sinal de falha
 

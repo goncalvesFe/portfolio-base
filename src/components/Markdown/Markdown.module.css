@@ -129,6 +129,18 @@
   background: #fff;
 }
 
+/* Fórmulas em bloco ($$ ... $$) largas rolam na horizontal. */
+.markdown :global(.katex-display) {
+  margin: 1.4em 0;
+  padding: 4px 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.markdown :global(.katex) {
+  font-size: 1.08em;
+}
+
 .tableWrap {
   max-width: 100%;
   margin: 0 0 1.4em;
